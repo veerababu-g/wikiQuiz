@@ -1,0 +1,5 @@
+{
+  "name": "WikiQuiz",
+  "description": "Generate comprehensive quizzes from Wikipedia articles using AI. Features automated content extraction, multiple difficulty levels, and interactive quiz-taking modes.",
+  "requestFramePermissions": []
+}
